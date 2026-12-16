@@ -21,7 +21,7 @@ START_URL = urljoin(BASE_URL, "catalogue/page-1.html")
 HEADERS = {"User-Agent": "Mozilla/5.0 (book-scraper portfolio demo)"}
 DELAY_SECONDS = 0.5          # be polite: wait between requests
 RATING_WORDS = {"One": 1, "Two": 2, "Three": 3, "Four": 4, "Five": 5}
-MIN_RATING = 1   # 4 yaparsan sadece 4-5 yıldızlıları kaydeder
+MIN_RATING = 1   # set to 4 to keep only 4-5 star books
 
 
 def fetch(session, url, retries=3):
