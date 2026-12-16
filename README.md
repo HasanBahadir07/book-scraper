@@ -8,6 +8,7 @@ Scrapes all 1,000 books from [books.toscrape.com](https://books.toscrape.com) an
 - Cleans the data (prices as numbers, ratings as 1–5, duplicates removed)
 - Exports a formatted **Excel** file (bold header, filters, frozen top row) and a **CSV**
 - Polite scraping: delay between requests, retries on network errors
+- Configurable filters (e.g. `MIN_RATING = 4` to keep only 4–5 star books)
 
 ## Tech
 Python · requests · BeautifulSoup · pandas · openpyxl
